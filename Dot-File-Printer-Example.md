@@ -1,8 +1,6 @@
 Below is an example of how to run the DotFilePrinter for a design.
 
 
-...
-
 public static void main(String[] args) throws IOException {
 
 	System.out.println("Loading Device and Design...");		
@@ -21,4 +19,3 @@ public static void main(String[] args) throws IOException {
 	// dot gives the best results, but the GraphViz program used to render can be changed
 	displayDotFile(fileout, "dot");
 }
-...
