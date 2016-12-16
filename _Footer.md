@@ -1,1 +1,1 @@
-RapidSmith 2
+RapidSmith 2 Wiki
