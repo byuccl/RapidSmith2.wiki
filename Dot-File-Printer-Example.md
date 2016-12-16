@@ -1,5 +1,5 @@
 Below is an example of how to run the DotFilePrinter for a design.
-```
+```java
 public static void main(String[] args) throws IOException {
 
 	System.out.println("Loading Device and Design...");		
