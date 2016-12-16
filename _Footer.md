@@ -1,1 +1,1 @@
-## RapidSmith 2 Wiki Documentation
+### RapidSmith 2 Wiki Documentation
